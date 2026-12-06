@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Popular Drinks</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-dark text-white">
+ 
+    <nav class="navbar navbar-dark bg-black p-3">
+<div class="container">
+<span class="navbar-brand" id="textoSesion">Invitado</span>
+<div class="d-flex gap-2">
+<button type="button" class="btn btn-warning btn-sm" id="btnAbrirLogin" data-bs-toggle="modal" data-bs-target="#modalLogin">
+                    Iniciar Sesión
+</button>
+<button type="button" class="btn btn-outline-light btn-sm d-none" id="btnCerrarSesion" onclick="cerrarSesion()">
+                    Cerrar Sesión
+</button>
+</div>
+</div>
+</nav>
+ 
+    <main class="container my-4">
+<h1 class="mb-4">Popular Drinks</h1>
+ 
+        <article class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4" id="cardsProductos"></article>
+</main>
+ 
+    <!-- Modal sencillo de inicio de sesión -->
+<div class="modal fade" id="modalLogin" tabindex="-1">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content text-dark">
+<div class="modal-header">
+<h5 class="modal-title">Iniciar Sesión</h5>
+<button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body">
+<input type="text" id="usuario" class="form-control mb-2" placeholder="Usuario (emilys)">
+<input type="password" id="contrasena" class="form-control mb-3" placeholder="Contraseña (emilyspass)">
+<button type="button" class="btn btn-warning w-100" onclick="iniciarSesion()">Entrar</button>
+</div>
+</div>
+</div>
+</div>
+ 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>
